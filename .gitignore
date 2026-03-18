@@ -12,3 +12,6 @@ game_state.jsonl
 
 # vs code files
 .vscode
+
+#logging files
+game_events.jsonl
